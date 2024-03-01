@@ -1,9 +1,6 @@
 Welcome to the Everynote wiki!
 # Notebooks
 
-## Overview
-- Users can effortlessly manage their notebooks with a set of intuitive actions.
-- The system ensures a seamless experience for viewing, creating, updating, and deleting notebooks.
 
 ### Notebook Actions
 1. **View Notebooks**
