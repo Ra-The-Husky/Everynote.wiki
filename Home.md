@@ -57,7 +57,7 @@ Welcome to the Everynote wiki!
 3. **Delete Tags from Note**
    - Users should be able to delete a tag from a note.
 
-### Filtering System /Bonus
+### Filtering System(Bonus)
 - **Filter by Tag and/or Notebook**
   - Users should be able to filter out their notes by tag and/or notebook.
   - Users should be able to view the results of their filter.
