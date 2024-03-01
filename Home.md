@@ -10,7 +10,7 @@ Welcome to the Everynote wiki!
    - Lets users create new notebooks.
 
 3. **Update Notebooks**
-   - Users have the ability to modify and enhance the content of their existing notebooks.
+   - Users have the ability to modify their existing notebooks.
 
 4. **Delete Notebooks**
    - Provides users with the option to remove notebooks they no longer need.
