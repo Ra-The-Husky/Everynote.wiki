@@ -13,13 +13,13 @@ Welcome to the Everynote wiki!
    - Users have the ability to modify their existing notebooks.
 
 4. **Delete Notebooks**
-   - Provides users with the option to remove notebooks they no longer need.
+   - Provides users with the option to remove notebooks.
 
 ## Notes
 
 ### Note Actions
 1. **View Notes**
-   - Users can explore and review all the notes contained within their notebooks.
+   - Users can view all the notes within their notebooks.
 
 2. **Create New Notes**
    - Users can add new notes within a selected notebook.
