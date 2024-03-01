@@ -7,7 +7,7 @@ Welcome to the Everynote wiki!
    - Users can access and view a list of all their notebooks.
 
 2. **Create New Notebooks**
-   - Lets users to start fresh by creating new notebooks tailored to their needs.
+   - Lets users create new notebooks.
 
 3. **Update Notebooks**
    - Users have the ability to modify and enhance the content of their existing notebooks.
