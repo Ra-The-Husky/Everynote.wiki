@@ -4,7 +4,7 @@ Welcome to the Everynote wiki!
 
 ### Notebook Actions
 1. **View Notebooks**
-   - Users can access and view a comprehensive list of all their notebooks.
+   - Users can access and view a list of all their notebooks.
 
 2. **Create New Notebooks**
    - Lets users to start fresh by creating new notebooks tailored to their needs.
