@@ -19,10 +19,10 @@ Welcome to the Everynote wiki!
 
 ### Note Actions
 1. **View Notes**
-   - Users can view all the notes within their notebooks.
+   - Users can viww all the notes within their notebooks.
 
 2. **Create New Notes**
-   - Users can add new notes within a selected notebook.
+   - Users can add new notes within a notebook.
 
 3. **Update Notes**
    - Allows users to update the content of their notes.
@@ -34,16 +34,16 @@ Welcome to the Everynote wiki!
 
 ### Task Actions
 1. **View Tasks**
-   - Users can access a list of all tasks they have created.
+   - Users can access a list of all tasks they created.
 
 2. **Create New Tasks**
-   - Users can add new tasks, making task management efficient.
+   - Users can add new tasks
 
 3. **Update Tasks**
-   - Users have the ability to modify and update the details of their tasks.
+   - Users have the ability to modify the details of their tasks.
 
 4. **Delete Tasks**
-   - Users can remove tasks they have created.
+   - Users can remove tasks they created.
 
 ## Tags
 
@@ -59,9 +59,9 @@ Welcome to the Everynote wiki!
 
 ### Filtering System
 - **Filter by Tag and/or Notebook**
-  - Users can refine their view by adding filters based on tags and/or notebooks.
+  - Users can filter their view by adding filters based on tags and/or notebooks.
 
 - **View Filtered Results**
-  - Lets user filter notes, allowing easier access to prefered results.
+  - Lets user filter notes, allowing access to prefered results.
 
 ![Everynote_Schema](https://github.com/Ra-The-Husky/Everynote/assets/56526603/72ea4324-f70b-46e8-88f7-7a788e87b671)
