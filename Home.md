@@ -135,6 +135,8 @@ As a user, I want a note to be able to have multiple tags assigned to it.
 
 As a user, I want tags to have a reasonable length limit.
 
+As a user, I want to be able to remove a tag from note.
+
 
 ## Tasks:
 
@@ -144,7 +146,7 @@ As a user, I want my tasks to include a title and a list of tasks with checkboxe
 
 As a user, I want to be able to check off tasks that have been completed.
 
-As a user, I want my completed tasks to be visually checked off on my list tasks, indicating they've been completed.
+As a user, I want my completed tasks to be visually checked off on my tasks list, indicating they've been completed.
 
 
 ## Filter (bonus):
