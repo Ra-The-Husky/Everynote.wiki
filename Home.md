@@ -69,7 +69,7 @@ Welcome to the Everynote wiki!
 # User Stories
 ## Login/Sign-Up:
 
-As a new user, I want to be able to required to sign up to access the website.
+As a new user, I want to be required to login or sign up in order to access the website.
 
 As a new user, I want the sign up form to include username, email, password, and confirm password fields.
 
@@ -92,7 +92,7 @@ As a user, I want navigation elements present so I can access all the notes/task
 
 As a user, I want to be able to navigate all my content by individual notes, notebooks, or tasks.
 
-As a user, I want the overview page to be replaced by with the content I selected in the navigation.
+As a user, I want the overview page to be replaced by the content I selected in the navigation.
 
 
 ## Notebooks:
