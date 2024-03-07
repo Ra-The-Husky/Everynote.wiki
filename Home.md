@@ -154,3 +154,15 @@ As a user, I want my completed tasks to be visually checked off on my tasks list
 As a user, I want to be able to search my notes filtered by tags that have been assigned to them and/or the notebook they belong to.
 
 As a user, I want to be able to clear any filter options I currently have selected.
+
+## WireFrames:
+![Notes via notebooks 2@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/0734c532-0941-47b7-a134-3ba84eea5ace)
+![tasks@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/4ccd5e40-b465-4e31-8377-100def867c9a)
+![Home Page@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/0ac4d897-22f4-4c00-9314-5a828bd32290)
+![Log in@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/21c1abde-1986-4401-8759-50f027aa3c43)
+![Notes via notebooks@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/2452b041-0408-4498-8d2c-2ef8d70ac917)
+![Sign up modal@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/3c287c85-ad56-40ae-a2f0-d0644cc4b716)
+![view or update a task 2@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/47b7e8d2-58bb-451f-a4e5-eda04ea1fabf)
+![Create a task@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/013a89f3-0ea8-4b05-bd1d-6ead7574c2e7)
+![delte module@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/ac8d6828-b73e-40b8-88cb-cc2863deb2de)
+![Notebooks@1x](https://github.com/Ra-The-Husky/Everynote/assets/56526603/7762bdd4-bcbc-4aae-aec3-8da15afac99c)
